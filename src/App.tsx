@@ -3,6 +3,7 @@ import "./App.css";
 import FormPage from "./pages/FormPage";
 import HomePage from "./pages/HomePage";
 import PregnantForm from "./pages/PregnantForm";
+import TugasForm from "./pages/TugasForm";
 
 const App = () => {
   return (
@@ -12,6 +13,7 @@ const App = () => {
           <Link to="/">Home</Link>
           <Link to="/form">Form</Link>
           <Link to="/pregnant">Pregnant</Link>
+          <Link to="/tugas-form">Tugas Form</Link>
         </nav>
       </header>
       <main className="app__content">
@@ -19,6 +21,7 @@ const App = () => {
           <Route path="/" element={<HomePage />} />
           <Route path="/form" element={<FormPage />} />
           <Route path="/pregnant" element={<PregnantForm />} />
+          <Route path="/tugas-form" element={<TugasForm />} />
         </Routes>
       </main>
     </div>
